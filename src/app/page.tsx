@@ -33,17 +33,17 @@ export default function Home() {
           <div className="absolute inset-0 z-10 bg-black/70" />
           <div className="z-20 p-4">
             <h1 className="font-headline text-5xl font-bold tracking-tight text-white drop-shadow-lg md:text-8xl">
-              Where Talent Meets The Stage
+              अब एक्टिंग सीखना हुआ आसान!
             </h1>
             <p className="mx-auto mt-6 max-w-3xl text-lg text-primary-foreground/90 drop-shadow-md md:text-2xl">
-              Discover your potential at Ambikapur Acting Institute. Your journey to the spotlight begins here.
+              Join our professional acting courses & free workshops today!
             </p>
             <div className="mt-10 flex flex-wrap justify-center gap-4">
               <Button size="lg" asChild>
                 <Link href="#admissions">Join Now</Link>
               </Button>
               <Button size="lg" variant="secondary" asChild>
-                <Link href="#events">Auditions & Events</Link>
+                <Link href="#events">Register for Audition</Link>
               </Button>
             </div>
           </div>

@@ -1,5 +1,5 @@
 import Image from 'next/image';
-import { Phone, MapPin, Instagram, Youtube, Facebook } from 'lucide-react';
+import { Phone, MapPin, Instagram, Youtube, Facebook, Clock } from 'lucide-react';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Card, CardContent } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
@@ -26,13 +26,17 @@ const ContactLocation = () => {
           <div className="space-y-6 text-lg">
              <div className="flex items-start gap-4">
               <MapPin className="h-6 w-6 shrink-0 text-primary" />
-              <span>In front of Indravati Vatika, Ambikapur, Chhattisgarh</span>
+              <span>Located near Indra Vatika, Opp. Mahamaya Mandir, Ambikapur</span>
             </div>
             <div className="flex items-center gap-4">
               <Phone className="h-6 w-6 text-primary" />
               <a href="tel:+916269819259" className="hover:text-primary">
                 +91 6269819259
               </a>
+            </div>
+            <div className="flex items-center gap-4">
+              <Clock className="h-6 w-6 text-primary" />
+              <span>Timing: 4:00 PM - 6:00 PM</span>
             </div>
              <div className="flex items-center gap-4">
                <Button asChild>

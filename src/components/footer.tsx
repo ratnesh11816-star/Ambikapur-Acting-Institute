@@ -13,7 +13,7 @@ const Footer = () => {
             </span>
           </Link>
           <p className="text-muted-foreground">
-            Where talent meets the stage.
+            "Stage is not just a place...it's a feeling."
           </p>
         </div>
         <div>
@@ -45,7 +45,7 @@ const Footer = () => {
           <h3 className="mb-4 font-headline font-semibold uppercase tracking-wider">Contact Us</h3>
           <div className="space-y-2 text-muted-foreground">
             <p>Director: Ratnesh Pandey</p>
-            <p>In front of Indravati Vatika</p>
+            <p>Near Indra Vatika, Opp. Mahamaya Mandir</p>
             <p>Ambikapur, Chhattisgarh</p>
             <p>Phone: +91 6269819259</p>
           </div>

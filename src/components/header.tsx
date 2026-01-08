@@ -74,7 +74,7 @@ const Header = () => {
                 </nav>
                 <SheetClose asChild>
                   <Button asChild>
-                    <Link href="#admissions">Join Now</Link>
+                    <Link href="#admissions">Register for Audition</Link>
                   </Button>
                 </SheetClose>
               </div>
