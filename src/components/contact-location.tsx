@@ -1,5 +1,5 @@
 import Image from 'next/image';
-import { Mail, Phone, MapPin } from 'lucide-react';
+import { Mail, Phone, MapPin, Clock, UserCircle, Instagram } from 'lucide-react';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Card, CardContent } from '@/components/ui/card';
 
@@ -14,7 +14,7 @@ const ContactLocation = () => {
         </h2>
         <p className="mx-auto mt-4 max-w-2xl text-muted-foreground">
           We're here to help you on your journey. Reach out to us with any
-          questions.
+          questions. Limited seats available, all age groups welcome!
         </p>
       </div>
 
@@ -24,20 +24,28 @@ const ContactLocation = () => {
             Contact Information
           </h3>
           <div className="space-y-4 text-lg">
-            <div className="flex items-center gap-4">
+             <div className="flex items-center gap-4">
               <MapPin className="h-6 w-6 text-primary" />
-              <span>Sarguja University Road, Ambikapur, Chhattisgarh, 497001</span>
+              <span>Near Indra Vatika, Opp. Mahamaya Mandir, Ambikapur</span>
             </div>
             <div className="flex items-center gap-4">
               <Phone className="h-6 w-6 text-primary" />
-              <a href="tel:+5551234567" className="hover:text-primary">
-                (555) 123-4567
+              <a href="tel:+916269819259" className="hover:text-primary">
+                +91 62698 19259
               </a>
             </div>
             <div className="flex items-center gap-4">
-              <Mail className="h-6 w-6 text-primary" />
-              <a href="mailto:contact@aaiconnect.com" className="hover:text-primary">
-                contact@aaiconnect.com
+              <Clock className="h-6 w-6 text-primary" />
+              <span>Timing: 4:00 PM - 6:00 PM</span>
+            </div>
+             <div className="flex items-center gap-4">
+              <UserCircle className="h-6 w-6 text-primary" />
+              <span>Director: Ratnesh Pandey (Acting Specialist)</span>
+            </div>
+            <div className="flex items-center gap-4">
+              <Instagram className="h-6 w-6 text-primary" />
+              <a href="https://www.instagram.com/ambikapur_acting_institute" target="_blank" rel="noopener noreferrer" className="hover:text-primary">
+                ambikapur_acting_institute
               </a>
             </div>
           </div>

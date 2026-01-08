@@ -1,63 +1,38 @@
 import {
-  BookOpen,
-  Clapperboard,
-  MicVocal,
-  Star,
-  Swords,
-  Theater,
-  Users,
+  Calendar,
+  Sparkles,
+  Award,
+  Crown,
 } from 'lucide-react';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 
 const courses = [
   {
-    title: 'Introduction to Acting',
-    description:
-      'Master the fundamentals of acting, including stage presence, voice, and movement.',
-    faculty: 'Mr. Anupam Kher',
-    icon: Theater,
+    title: '1 Month Program',
+    description: 'A beginner-friendly program covering the essentials of acting.',
+    price: '₹1500',
+    icon: Sparkles,
   },
   {
-    title: 'Intermediate Acting',
+    title: '3 Month Program',
     description:
-      'Deepen your craft with scene study, character development, and ensemble work.',
-    faculty: 'Ms. Shabana Azmi',
-    icon: Users,
+      'Build a strong foundation with our comprehensive 3-month acting program.',
+    price: '₹4000',
+    icon: Calendar,
   },
   {
-    title: 'Advanced Acting',
+    title: '6 Month Program',
     description:
-      'For the serious actor. Focus on advanced techniques and performance projects.',
-    faculty: 'Mr. Naseeruddin Shah',
-    icon: Star,
+      'Take your skills to the next level with our intensive 6-month acting program.',
+    price: '₹8000',
+    icon: Award,
   },
   {
-    title: 'Stage Combat',
+    title: '12 Month Program',
     description:
-      'Learn safe and effective techniques for unarmed and armed stage combat.',
-    faculty: 'Mr. Vidyut Jammwal',
-    icon: Swords,
-  },
-  {
-    title: 'Method Acting',
-    description:
-      'Explore the immersive techniques of method acting to create authentic characters.',
-    faculty: 'Mr. Irrfan Khan (In Memoriam)',
-    icon: BookOpen,
-  },
-  {
-    title: 'Screen Acting',
-    description:
-      'Adapt your skills for the camera with on-set training and performance for film/TV.',
-    faculty: 'Mr. Rajkummar Rao',
-    icon: Clapperboard,
-  },
-  {
-    title: 'Voice and Diction',
-    description:
-      'Develop a powerful and flexible voice for the stage and screen.',
-    faculty: 'Ms. Ratna Pathak Shah',
-    icon: MicVocal,
+      'A full year of regular programs to master your craft and prepare for a professional career.',
+    price: '₹15000',
+    icon: Crown,
   },
 ];
 
@@ -71,10 +46,10 @@ const CourseCatalog = () => {
           </h2>
           <p className="mx-auto mt-4 max-w-2xl text-muted-foreground">
             From foundational skills to specialized techniques, find the perfect
-            course to elevate your craft.
+            course to elevate your craft. Free workshops included!
           </p>
         </div>
-        <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
+        <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-4">
           {courses.map((course) => (
             <Card
               key={course.title}
@@ -92,8 +67,8 @@ const CourseCatalog = () => {
                 <p className="flex-grow text-muted-foreground">
                   {course.description}
                 </p>
-                <p className="mt-4 text-sm font-semibold">
-                  Faculty: {course.faculty}
+                <p className="mt-4 text-2xl font-bold text-primary">
+                  {course.price}
                 </p>
               </CardContent>
             </Card>

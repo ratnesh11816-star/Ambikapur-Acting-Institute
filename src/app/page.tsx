@@ -36,8 +36,7 @@ export default function Home() {
               Ambikapur Acting Institute
             </h1>
             <p className="mx-auto mt-4 max-w-2xl text-lg text-primary-foreground/80 drop-shadow-sm md:text-xl">
-              Unleash your potential. From stage to screen, your story starts at
-              AAI.
+              जहां हर कलाकार को मिलती हे एक नई पहचान!
             </p>
             <div className="mt-8 flex flex-wrap justify-center gap-4">
               <Button size="lg" variant="secondary" asChild>

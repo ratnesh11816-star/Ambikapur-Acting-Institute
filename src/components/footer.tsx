@@ -13,7 +13,7 @@ const Footer = () => {
             </span>
           </Link>
           <p className="text-muted-foreground">
-            Your journey to the stage begins here.
+            Stage is not just a place...it's a feeling.
           </p>
         </div>
         <div>
@@ -44,10 +44,10 @@ const Footer = () => {
         <div>
           <h3 className="mb-4 font-headline font-semibold">Contact Us</h3>
           <div className="space-y-2 text-muted-foreground">
-            <p>Sarguja University Road</p>
-            <p>Ambikapur, Chhattisgarh, 497001</p>
+            <p>Near Indra Vatika, Opp. Mahamaya Mandir</p>
+            <p>Ambikapur</p>
             <p>Email: contact@aaiconnect.com</p>
-            <p>Phone: (555) 123-4567</p>
+            <p>Phone: +91 62698 19259</p>
           </div>
         </div>
         <div>
@@ -59,7 +59,7 @@ const Footer = () => {
             <Link href="#" aria-label="Facebook">
               <Facebook className="h-6 w-6 text-muted-foreground hover:text-primary" />
             </Link>
-            <Link href="#" aria-label="Instagram">
+            <Link href="https://www.instagram.com/ambikapur_acting_institute" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
               <Instagram className="h-6 w-6 text-muted-foreground hover:text-primary" />
             </Link>
           </div>
