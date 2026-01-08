@@ -40,9 +40,17 @@ const ContactLocation = () => {
                 6269819259
                 </a>
             </div>
-            <div className="flex items-center gap-4">
-              <Clock className="h-6 w-6 text-primary" />
-              <span>Timing: 4:00 PM - 6:00 PM</span>
+            <div className="flex items-start gap-4">
+              <Clock className="h-6 w-6 shrink-0 text-primary" />
+              <div>
+                <p className="font-semibold">Batch Timings:</p>
+                <ul className="list-disc pl-5 text-muted-foreground">
+                    <li>9:00 AM - 11:00 AM</li>
+                    <li>1:00 PM - 3:00 PM</li>
+                    <li>4:00 PM - 6:00 PM</li>
+                    <li>7:00 PM - 9:00 PM</li>
+                </ul>
+              </div>
             </div>
              <div className="flex items-center gap-4">
                <Button asChild>
