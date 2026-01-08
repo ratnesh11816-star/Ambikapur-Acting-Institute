@@ -7,6 +7,7 @@ import Header from '@/components/header';
 import Footer from '@/components/footer';
 import CourseCatalog from '@/components/course-catalog';
 import AiRecommender from '@/components/ai-recommender';
+import DirectorMessage from '@/components/director-message';
 import StudentShowcase from '@/components/student-showcase';
 import NewsEvents from '@/components/news-events';
 import AdmissionInquiry from '@/components/admission-inquiry';
@@ -51,6 +52,7 @@ export default function Home() {
 
         <CourseCatalog />
         <AiRecommender />
+        <DirectorMessage />
         <StudentShowcase />
         <NewsEvents />
         <AdmissionInquiry />
