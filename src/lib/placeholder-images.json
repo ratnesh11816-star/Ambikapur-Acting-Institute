@@ -1,3 +1,52 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-background",
+      "description": "An empty theater stage with a single spotlight.",
+      "imageUrl": "https://images.unsplash.com/photo-1613210434051-4b00d62d03fb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx0aGVhdGVyJTIwc3RhZ2V8ZW58MHx8fHwxNzY3ODYwODkwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "theater stage"
+    },
+    {
+      "id": "showcase-1",
+      "description": "A student performing a dramatic monologue on stage under a spotlight.",
+      "imageUrl": "https://images.unsplash.com/photo-1523453127991-4e6c0eec474f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxhY3RvciUyMG1vbm9sb2d1ZXxlbnwwfHx8fDE3Njc4MDQ2ODV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "actor monologue"
+    },
+    {
+      "id": "showcase-2",
+      "description": "Two students engaged in an intense scene on a minimalist set.",
+      "imageUrl": "https://images.unsplash.com/photo-1764762170493-acd5e1a86042?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxzdGFnZSUyMGFjdGluZ3xlbnwwfHx8fDE3Njc4ODI2NDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "stage acting"
+    },
+    {
+      "id": "showcase-3",
+      "description": "A close-up shot of a student in character for a film scene.",
+      "imageUrl": "https://images.unsplash.com/photo-1594909122845-11baa439b7bf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxmaWxtJTIwYWN0aW5nfGVufDB8fHx8MTc2Nzg4MjY0MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "film acting"
+    },
+    {
+      "id": "showcase-4",
+      "description": "A group of students in a stage combat workshop.",
+      "imageUrl": "https://images.unsplash.com/photo-1539711889235-6658f48a8a1c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxhY3RpbmclMjB3b3Jrc2hvcHxlbnwwfHx8fDE3Njc4MDI3OTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "acting workshop"
+    },
+    {
+      "id": "showcase-5",
+      "description": "Student receiving an award on stage.",
+      "imageUrl": "https://images.unsplash.com/photo-1659274247836-3736fb2d984a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxhd2FyZCUyMGNlcmVtb255fGVufDB8fHx8MTc2Nzg4MjY0MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "award ceremony"
+    },
+    {
+      "id": "showcase-6",
+      "description": "A student captured in a moment of laughter during an improv class.",
+      "imageUrl": "https://picsum.photos/seed/showcase6/600/800",
+      "imageHint": "improv class"
+    },
+    {
+      "id": "contact-map",
+      "description": "A stylized map showing the location of the institute in Ambikapur.",
+      "imageUrl": "https://images.unsplash.com/photo-1446776899648-aa78eefe8ed0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjaXR5JTIwbWFwfGVufDB8fHx8MTc2Nzg1NTc0Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "city map"
+    }
+  ]
 }
