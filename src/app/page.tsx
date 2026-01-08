@@ -40,10 +40,10 @@ export default function Home() {
             </p>
             <div className="mt-10 flex flex-wrap justify-center gap-4">
               <Button size="lg" asChild>
-                <Link href="#courses">Join Now</Link>
+                <Link href="#admissions">Join Now</Link>
               </Button>
               <Button size="lg" variant="secondary" asChild>
-                <Link href="#admissions">Register for Audition</Link>
+                <Link href="#events">Auditions & Events</Link>
               </Button>
             </div>
           </div>

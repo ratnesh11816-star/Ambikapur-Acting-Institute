@@ -55,7 +55,7 @@ const NewsEvents = () => {
                   </CardTitle>
                 </div>
                 <div className="hidden items-center gap-2 text-sm text-muted-foreground sm:flex">
-                  <Calendar className="h-4 w-4" />
+                  <event.icon className="h-4 w-4" />
                   <span>{event.date}</span>
                 </div>
               </div>
@@ -63,7 +63,7 @@ const NewsEvents = () => {
             <CardContent>
               <CardDescription>{event.description}</CardDescription>
               <div className="mt-4 flex items-center gap-2 text-sm text-muted-foreground sm:hidden">
-                <Calendar className="h-4 w-4" />
+                <event.icon className="h-4 w-4" />
                 <span>{event.date}</span>
               </div>
             </CardContent>

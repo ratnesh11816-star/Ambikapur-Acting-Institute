@@ -18,12 +18,12 @@ const StudentShowcase = () => {
             moments from their journey at AAI.
           </p>
         </div>
-        <div className="grid grid-cols-2 gap-4 md:grid-cols-3 lg:grid-cols-4">
+        <div className="grid grid-cols-2 gap-4 md:grid-cols-4">
           {showcaseImages.map((image, index) => (
             <div
               key={image.id}
-              className={`group relative aspect-[3/4] overflow-hidden rounded-lg shadow-lg transition-transform duration-300 hover:scale-105 ${
-                index === 1 || index === 4 ? 'col-span-2 row-span-2 aspect-video md:aspect-[4/3] lg:aspect-auto' : ''
+              className={`group relative overflow-hidden rounded-lg shadow-lg transition-transform duration-300 hover:scale-105 ${
+                index % 5 === 1 || index % 5 === 2 ? 'col-span-2 row-span-2' : 'aspect-[3/4]'
               }`}
             >
               <Image
