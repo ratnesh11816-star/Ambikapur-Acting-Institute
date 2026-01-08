@@ -1,8 +1,8 @@
 
 'use client';
 
-import { useEffect, useRef } from 'react';
-import { useFormState, useFormStatus } from 'react-dom';
+import { useEffect, useRef, useActionState } from 'react';
+import { useFormStatus } from 'react-dom';
 import { useForm } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
 import { z } from 'zod';
@@ -69,7 +69,7 @@ const courses = [
   ];
 
 const AdmissionInquiry = () => {
-  const [state, formAction] = useFormState(submitInquiry, initialState);
+  const [state, formAction] = useActionState(submitInquiry, initialState);
   const { toast } = useToast();
   const formRef = useRef<HTMLFormElement>(null);
 
