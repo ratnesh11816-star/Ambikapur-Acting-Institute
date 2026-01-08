@@ -34,6 +34,12 @@ const ContactLocation = () => {
                 +91 6269819259
               </a>
             </div>
+             <div className="mt-8 text-center">
+                <p className="text-2xl font-bold text-primary">For any query please call now</p>
+                <a href="tel:+916269819259" className="text-4xl font-headline font-bold text-accent hover:text-primary">
+                6269819259
+                </a>
+            </div>
             <div className="flex items-center gap-4">
               <Clock className="h-6 w-6 text-primary" />
               <span>Timing: 4:00 PM - 6:00 PM</span>
