@@ -9,21 +9,21 @@ import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 const courses = [
   {
     title: '1 Month Program',
-    description: 'A beginner-friendly program covering the essentials of acting.',
+    description: 'A beginner-friendly program covering the essentials of acting. Includes 1 bonus program.',
     price: '₹1500',
     icon: Sparkles,
   },
   {
     title: '3 Month Program',
     description:
-      'Build a strong foundation with our comprehensive 3-month acting program.',
+      'Build a strong foundation with our comprehensive 3-month acting program. Includes 3 bonus programs.',
     price: '₹4000',
     icon: Calendar,
   },
   {
     title: '6 Month Program',
     description:
-      'Take your skills to the next level with our intensive 6-month acting program.',
+      'Take your skills to the next level with our intensive 6-month acting program. Includes 6 bonus programs.',
     price: '₹8000',
     icon: Award,
   },

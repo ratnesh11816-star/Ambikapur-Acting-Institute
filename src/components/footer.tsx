@@ -47,19 +47,12 @@ const Footer = () => {
             <p>Director: Ratnesh Pandey</p>
             <p>Near Indra Vatika, Opp. Mahamaya Mandir</p>
             <p>Ambikapur</p>
-            <p>Email: contact@aaiconnect.com</p>
-            <p>Phone: +91 62698 19259</p>
+            <p>Phone: +91 6269819259</p>
           </div>
         </div>
         <div>
           <h3 className="mb-4 font-headline font-semibold">Follow Us</h3>
           <div className="flex space-x-4">
-            <Link href="#" aria-label="Twitter">
-              <Twitter className="h-6 w-6 text-muted-foreground hover:text-primary" />
-            </Link>
-            <Link href="#" aria-label="Facebook">
-              <Facebook className="h-6 w-6 text-muted-foreground hover:text-primary" />
-            </Link>
             <Link href="https://www.instagram.com/ambikapur_acting_institute" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
               <Instagram className="h-6 w-6 text-muted-foreground hover:text-primary" />
             </Link>

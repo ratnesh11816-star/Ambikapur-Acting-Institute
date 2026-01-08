@@ -31,7 +31,7 @@ const ContactLocation = () => {
             <div className="flex items-center gap-4">
               <Phone className="h-6 w-6 text-primary" />
               <a href="tel:+916269819259" className="hover:text-primary">
-                +91 62698 19259
+                +91 6269819259
               </a>
             </div>
             <div className="flex items-center gap-4">
