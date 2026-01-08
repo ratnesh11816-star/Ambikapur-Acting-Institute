@@ -19,7 +19,7 @@ export default function Home() {
     <div className="flex min-h-dvh flex-col bg-background">
       <Header />
       <main className="flex-1">
-        <section className="relative flex h-[60vh] w-full items-center justify-center text-center text-white md:h-[80vh]">
+        <section className="relative flex h-[70vh] w-full items-center justify-center text-center text-white md:h-[90vh]">
           {heroImage && (
             <Image
               src={heroImage.imageUrl}
@@ -30,20 +30,20 @@ export default function Home() {
               data-ai-hint={heroImage.imageHint}
             />
           )}
-          <div className="absolute inset-0 z-10 bg-black/60" />
+          <div className="absolute inset-0 z-10 bg-black/70" />
           <div className="z-20 p-4">
-            <h1 className="font-headline text-4xl font-bold tracking-tighter text-white drop-shadow-lg md:text-7xl">
-              Ambikapur Acting Institute
+            <h1 className="font-headline text-5xl font-bold tracking-tight text-white drop-shadow-lg md:text-8xl">
+              Where Talent Meets The Stage
             </h1>
-            <p className="mx-auto mt-4 max-w-2xl text-lg text-primary-foreground/80 drop-shadow-sm md:text-xl">
-              जहां हर कलाकार को मिलती हे एक नई पहचान!
+            <p className="mx-auto mt-6 max-w-3xl text-lg text-primary-foreground/90 drop-shadow-md md:text-2xl">
+              Discover your potential at Ambikapur Acting Institute. Your journey to the spotlight begins here.
             </p>
-            <div className="mt-8 flex flex-wrap justify-center gap-4">
-              <Button size="lg" variant="secondary" asChild>
-                <Link href="#courses">Explore Courses</Link>
-              </Button>
+            <div className="mt-10 flex flex-wrap justify-center gap-4">
               <Button size="lg" asChild>
-                <Link href="#admissions">Admissions</Link>
+                <Link href="#courses">Join Now</Link>
+              </Button>
+              <Button size="lg" variant="secondary" asChild>
+                <Link href="#admissions">Register for Audition</Link>
               </Button>
             </div>
           </div>

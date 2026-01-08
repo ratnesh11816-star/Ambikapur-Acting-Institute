@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useEffect } from 'react';
+import React, { useEffect, useRef } from 'react';
 import { useFormState, useFormStatus } from 'react-dom';
 import { useForm } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
@@ -36,11 +36,13 @@ type FormValues = z.infer<typeof inquirySchema>;
 const initialState = {
   message: '',
   errors: {},
+  reset: false,
 };
 
 const AdmissionInquiry = () => {
   const [state, formAction] = useFormState(submitInquiry, initialState);
   const { toast } = useToast();
+  const formRef = useRef<HTMLFormElement>(null);
 
   const form = useForm<FormValues>({
     resolver: zodResolver(inquirySchema),
@@ -70,22 +72,21 @@ const AdmissionInquiry = () => {
   }, [state, toast, form]);
 
   return (
-    <section id="admissions" className="bg-secondary">
+    <section id="admissions" className="bg-muted">
       <div className="container">
         <div className="mx-auto max-w-2xl">
-          <Card className="shadow-xl">
+          <Card className="border-border bg-background shadow-xl">
             <CardHeader className="text-center">
-              <CardTitle className="font-headline text-3xl font-bold md:text-4xl">
-                Start Your Journey
+              <CardTitle className="font-headline text-4xl font-bold md:text-5xl">
+                Register for Audition
               </CardTitle>
-              <CardDescription className="pt-2">
-                Have questions or ready to apply? Fill out the form below, and
-                our admissions team will get in touch with you shortly.
+              <CardDescription className="pt-2 text-muted-foreground">
+                Fill out the form below to register for an upcoming audition or to inquire about our programs.
               </CardDescription>
             </CardHeader>
             <CardContent>
               <Form {...form}>
-                <form action={formAction} className="space-y-6">
+                <form ref={formRef} action={formAction} className="space-y-6">
                   <FormField
                     control={form.control}
                     name="name"
@@ -95,7 +96,7 @@ const AdmissionInquiry = () => {
                         <FormControl>
                           <Input placeholder="Your Name" {...field} />
                         </FormControl>
-                        <FormMessage>{state?.errors?.name}</FormMessage>
+                        <FormMessage>{state?.errors?.name?.[0]}</FormMessage>
                       </FormItem>
                     )}
                   />
@@ -112,7 +113,7 @@ const AdmissionInquiry = () => {
                             {...field}
                           />
                         </FormControl>
-                        <FormMessage>{state?.errors?.email}</FormMessage>
+                        <FormMessage>{state?.errors?.email?.[0]}</FormMessage>
                       </FormItem>
                     )}
                   />
@@ -129,7 +130,7 @@ const AdmissionInquiry = () => {
                             {...field}
                           />
                         </FormControl>
-                        <FormMessage>{state?.errors?.message}</FormMessage>
+                        <FormMessage>{state?.errors?.message?.[0]}</FormMessage>
                       </FormItem>
                     )}
                   />
@@ -145,18 +146,17 @@ const AdmissionInquiry = () => {
 };
 
 function SubmitButton() {
-    // This is a custom hook from React DOM for pending state
     const { pending } = useFormStatus();
   
     return (
-      <Button type="submit" className="w-full" aria-disabled={pending}>
+      <Button type="submit" className="w-full" size="lg" aria-disabled={pending}>
         {pending ? (
           <>
             <Loader2 className="mr-2 h-4 w-4 animate-spin" />
             Submitting...
           </>
         ) : (
-          'Send Inquiry'
+          'Submit Registration'
         )}
       </Button>
     );
