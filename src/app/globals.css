@@ -4,25 +4,25 @@
 
 @layer base {
   :root {
-    --background: 51 100% 95%;
-    --foreground: 224 71.4% 4.1%;
-    --card: 60 50% 95%;
-    --card-foreground: 224 71.4% 4.1%;
-    --popover: 60 50% 95%;
-    --popover-foreground: 224 71.4% 4.1%;
-    --primary: 0 72% 51%;
-    --primary-foreground: 0 0% 98%;
-    --secondary: 0 80% 90%;
-    --secondary-foreground: 0 100% 27%;
-    --muted: 60 20% 85%;
+    --background: 48 50% 97%;
+    --foreground: 20 10% 15%;
+    --card: 45 45% 94%;
+    --card-foreground: 20 10% 15%;
+    --popover: 45 45% 94%;
+    --popover-foreground: 20 10% 15%;
+    --primary: 350 70% 45%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 30 60% 92%;
+    --secondary-foreground: 20 10% 25%;
+    --muted: 40 30% 88%;
     --muted-foreground: 240 5% 34%;
-    --accent: 51 100% 50%;
-    --accent-foreground: 0 0% 0%;
+    --accent: 40 90% 55%;
+    --accent-foreground: 20 10% 10%;
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 0 0% 98%;
-    --border: 60 20% 82%;
-    --input: 60 20% 82%;
-    --ring: 51 100% 50%;
+    --border: 40 20% 85%;
+    --input: 40 20% 85%;
+    --ring: 350 70% 45%;
     --radius: 0.5rem;
   }
 
@@ -33,19 +33,19 @@
     --card-foreground: 0 0% 98%;
     --popover: 240 10% 3.9%;
     --popover-foreground: 0 0% 98%;
-    --primary: 0 72% 51%;
+    --primary: 350 70% 55%;
     --primary-foreground: 0 0% 10%;
     --secondary: 240 3.7% 15.9%;
     --secondary-foreground: 0 0% 98%;
     --muted: 240 3.7% 15.9%;
     --muted-foreground: 240 5% 64.9%;
-    --accent: 51 100% 50%;
-    --accent-foreground: 0 0% 0%;
+    --accent: 40 90% 60%;
+    --accent-foreground: 20 10% 10%;
     --destructive: 0 62.8% 30.6%;
     --destructive-foreground: 0 0% 98%;
     --border: 240 3.7% 15.9%;
     --input: 240 3.7% 15.9%;
-    --ring: 0 80% 55%;
+    --ring: 350 80% 55%;
   }
 }
 
