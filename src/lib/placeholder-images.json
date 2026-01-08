@@ -3,19 +3,19 @@
     {
       "id": "hero-background",
       "description": "An empty theatre stage with a single spotlight illuminating the center.",
-      "imageUrl": "https://images.unsplash.com/photo-1453090927415-5f45085b65c0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzdGFnZSUyMHNwb3RsaWdodHxlbnwwfHx8fDE3Njc4MDcwMzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1615754890634-69ac8bca7189?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzdGFnZSUyMHNwb3RsaWdodHxlbnwwfHx8fDE3Njc4MDcwMzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "stage spotlight"
     },
     {
       "id": "director-ratnesh-pandey",
       "description": "A portrait of Ratnesh Pandey, Director of the Ambikapur Acting Institute.",
-      "imageUrl": "https://storage.googleapis.com/gcp-community-builder-team-web-app.appspot.com/images/ratnesh_pandey.jpg",
+      "imageUrl": "https://images.unsplash.com/photo-1716237442845-2879ddc086ad?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtYWxlJTIwcG9ydHJhaXQlMjBwcm9mZXNzaW9uYWx8ZW58MHx8fHwxNzY3ODg0NjU2fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "male portrait professional"
     },
     {
       "id": "showcase-1",
       "description": "Classic comedy and tragedy drama masks on a dark background.",
-      "imageUrl": "https://images.unsplash.com/photo-1640794082887-8346fb991e66?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxkcmFtYSUyMG1hc2tzfGVufDB8fHx8MTc2Nzg4NTM2MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1637693573655-af6c3ecf8399?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxkcmFtYSUyMG1hc2tzfGVufDB8fHx8MTc2Nzg4NTM2MHww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "drama masks"
     },
     {
@@ -27,19 +27,19 @@
     {
       "id": "showcase-3",
       "description": "A close-up of an actor's face showing intense emotion, with dramatic lighting.",
-      "imageUrl": "https://images.unsplash.com/photo-1572532344703-4291841aa13c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxhY3RvciUyMGV4cHJlc3Npb258ZW58MHx8fHwxNzY3ODg1MzYwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1759578239186-74bd903aabf3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxhY3RvciUyMGV4cHJlc3Npb258ZW58MHx8fHwxNzY3ODg1MzYwfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "actor expression"
     },
     {
       "id": "showcase-4",
       "description": "A group of actors rehearsing a scene on stage with scripts in hand.",
-      "imageUrl": "https://images.unsplash.com/photo-1741122682119-08cf5ef625ee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxhY3RpbmclMjByZWhlYXJzYWx8ZW58MHx8fHwxNzY3ODg1MzYwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1730791479679-db48036f7334?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxhY3RpbmclMjByZWhlYXJzYWx8ZW58MHx8fHwxNzY3ODg1MzYwfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "acting rehearsal"
     },
     {
       "id": "showcase-5",
       "description": "The back of an actor looking out from the wings of a stage.",
-      "imageUrl": "https://images.unsplash.com/photo-1615414046707-3d7d91938aa4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx0aGVhdHJlJTIwc3RhZ2V8ZW58MHx8fHwxNzY3ODg1MzYwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1610890690846-5149750c8634?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx0aGVhdHJlJTIwc3RhZ2V8ZW58MHx8fHwxNzY3ODg1MzYwfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "theatre stage"
     },
     {
@@ -51,7 +51,7 @@
     {
       "id": "contact-map",
       "description": "A stylized map showing the location of the institute in Ambikapur.",
-      "imageUrl": "https://images.unsplash.com/photo-1717343823307-973d0903d222?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y2l0eSUyMG1hcHxlbnwwfHx8fDE3Njc4NTU3NDJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1446776899648-aa78eefe8ed0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjaXR5JTIwbWFwfGVufDB8fHx8MTc2Nzg1NTc0Mnww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "city map"
     }
   ]
