@@ -3,55 +3,55 @@
     {
       "id": "hero-background",
       "description": "An empty theatre stage with a single spotlight illuminating the center.",
-      "imageUrl": "https://images.unsplash.com/photo-1615754890634-69ac8bca7189?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzdGFnZSUyMHNwb3RsaWdodHxlbnwwfHx8fDE3Njc4MDcwMzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1605419589330-0b6dede4c265?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzdGFnZSUyMHNwb3RsaWdodHxlbnwwfHx8fDE3Njc4MDcwMzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "stage spotlight"
     },
     {
       "id": "director-ratnesh-pandey",
       "description": "A portrait of Ratnesh Pandey, Director of the Ambikapur Acting Institute.",
-      "imageUrl": "https://images.unsplash.com/photo-1716237442845-2879ddc086ad?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtYWxlJTIwcG9ydHJhaXQlMjBwcm9mZXNzaW9uYWx8ZW58MHx8fHwxNzY3ODg0NjU2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://storage.googleapis.com/gcp-community-builder-team-web-app.appspot.com/images/ratnesh_pandey_2.jpg",
       "imageHint": "male portrait professional"
     },
     {
       "id": "showcase-1",
       "description": "Classic comedy and tragedy drama masks on a dark background.",
-      "imageUrl": "https://images.unsplash.com/photo-1637693573655-af6c3ecf8399?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxkcmFtYSUyMG1hc2tzfGVufDB8fHx8MTc2Nzg4NTM2MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1762417421419-f5f8ecfe9136?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxkcmFtYSUyMG1hc2tzfGVufDB8fHx8MTc2Nzg4NTM2MHww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "drama masks"
     },
     {
       "id": "showcase-2",
       "description": "An actor on stage, silhouetted against a dramatic background during a performance.",
-      "imageUrl": "https://images.unsplash.com/photo-1571173069043-82a7a13cee9f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx0aGVhdHJlJTIwcGVyZm9ybWFuY2V8ZW58MHx8fHwxNzY3ODg1MzYwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1764763180662-e4791157a87f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx0aGVhdHJlJTIwcGVyZm9ybWFuY2V8ZW58MHx8fHwxNzY3ODg1MzYwfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "theatre performance"
     },
     {
       "id": "showcase-3",
       "description": "A close-up of an actor's face showing intense emotion, with dramatic lighting.",
-      "imageUrl": "https://images.unsplash.com/photo-1759578239186-74bd903aabf3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxhY3RvciUyMGV4cHJlc3Npb258ZW58MHx8fHwxNzY3ODg1MzYwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1764762167194-bc3e97330121?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxhY3RvciUyMGV4cHJlc3Npb258ZW58MHx8fHwxNzY3ODg1MzYwfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "actor expression"
     },
     {
       "id": "showcase-4",
       "description": "A group of actors rehearsing a scene on stage with scripts in hand.",
-      "imageUrl": "https://images.unsplash.com/photo-1730791479679-db48036f7334?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxhY3RpbmclMjByZWhlYXJzYWx8ZW58MHx8fHwxNzY3ODg1MzYwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1747155827634-012749f4eca1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhY3RpbmclMjByZWhlYXJzYWx8ZW58MHx8fHwxNzY3ODg1MzYwfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "acting rehearsal"
     },
     {
       "id": "showcase-5",
       "description": "The back of an actor looking out from the wings of a stage.",
-      "imageUrl": "https://images.unsplash.com/photo-1610890690846-5149750c8634?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx0aGVhdHJlJTIwc3RhZ2V8ZW58MHx8fHwxNzY3ODg1MzYwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1565798846807-2af22c843402?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx0aGVhdHJlJTIwc3RhZ2V8ZW58MHx8fHwxNzY3ODg1MzYwfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "theatre stage"
     },
     {
       "id": "showcase-6",
       "description": "An actress applying makeup in a dressing room mirror before a show.",
-      "imageUrl": "https://images.unsplash.com/photo-1669257965650-3b1f34006395?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxhY3RyZXNzJTIwbWFrZXVwfGVufDB8fHx8MTc2Nzg4NTM2MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1598815082211-a9ede294e358?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxhY3RyZXNzJTIwbWFrZXVwfGVufDB8fHx8MTc2Nzg4NTM2MHww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "actress makeup"
     },
     {
       "id": "contact-map",
       "description": "A stylized map showing the location of the institute in Ambikapur.",
-      "imageUrl": "https://images.unsplash.com/photo-1446776899648-aa78eefe8ed0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjaXR5JTIwbWFwfGVufDB8fHx8MTc2Nzg1NTc0Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1717343823307-973d0903d222?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y2l0eSUyMG1hcHxlbnwwfHx8fDE3Njc4NTU3NDJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "city map"
     }
   ]
