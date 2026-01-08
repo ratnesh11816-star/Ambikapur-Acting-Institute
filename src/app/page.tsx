@@ -43,7 +43,7 @@ export default function Home() {
                 <Link href="#courses">Explore Courses</Link>
               </Button>
               <Button size="lg" asChild>
-                <Link href="#admissions">Apply Now</Link>
+                <Link href="#admissions">Admissions</Link>
               </Button>
             </div>
           </div>

@@ -44,6 +44,7 @@ const Footer = () => {
         <div>
           <h3 className="mb-4 font-headline font-semibold">Contact Us</h3>
           <div className="space-y-2 text-muted-foreground">
+            <p>Director: Ratnesh Pandey</p>
             <p>Near Indra Vatika, Opp. Mahamaya Mandir</p>
             <p>Ambikapur</p>
             <p>Email: contact@aaiconnect.com</p>
